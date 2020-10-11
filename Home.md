@@ -1,0 +1,1 @@
+This wiki will contain guides on how to connect to Scapetical DNS.
